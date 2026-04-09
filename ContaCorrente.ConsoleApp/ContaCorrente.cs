@@ -1,6 +1,6 @@
 using System.Linq.Expressions;
 
-namespace ContaCorrente;
+namespace ContaCorrente.ConsoleApp;
 
 class ContaCorrente
 {
@@ -32,6 +32,6 @@ class ContaCorrente
     }
     public decimal ObterSaldo()
     {
-        
+        return saldo;
     }
 }
